@@ -69,10 +69,11 @@ ul {
     text-transform: uppercase;
     text-decoration: none;
     color: #2E2F42;
+    font-family: 'Raleway', sans-serif;
     font-size: 18px;
     line-height: 1.16;
     letter-spacing: 0.54px;
-    font-weight: 600;
+    font-weight: 700;
     margin-right: 76px;
 }
 
@@ -355,6 +356,15 @@ h1 {
 .main-footer .container {
     display: flex;
     align-items: baseline;
+}
+
+.footer-logo-and-description-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-logo-and-description-container .logo {
+    margin-bottom: 16px;
 }
 
 .footer-socials {
